@@ -4,61 +4,52 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090711">
-<title>Prem Piyush | Digital Portfolio</title>
+<meta name="description" content="The creative portfolio of Prem Piyush — video editing, script writing, filmmaking and teaching.">
+<title>Prem Piyush | Creative Portfolio</title>
 <style>
-:root{--bg:#090711;--panel:#151020;--purple:#a855f7;--violet:#7c3aed;--muted:#b8adc9;--white:#f8f5ff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#28143d 0%,#090711 48%);color:var(--white);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
-.wrap{max-width:900px;margin:auto;padding:28px 18px 70px}.hero{min-height:88vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;animation:rise 1s ease both}
-.photo-wrap{width:min(68vw,280px);aspect-ratio:4/5;border-radius:28px;padding:3px;background:linear-gradient(145deg,#e9c7ff,#8b5cf6,#24103b);box-shadow:0 0 45px #9333ea55;overflow:hidden;animation:glow 4s ease-in-out infinite}
+:root{--bg:#090711;--panel:#15101f;--purple:#a855f7;--muted:#b8adc9;--white:#f8f5ff;--line:#ffffff19}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -8%,#38204e 0%,#090711 48%);color:var(--white);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit}.wrap{max-width:940px;margin:auto;padding:22px 17px 64px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:10px 2px 20px;color:#d9c9ec;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+nav a{text-decoration:none;opacity:.85}nav .brand{font-weight:850;color:#fff;letter-spacing:.16em}
+.hero{min-height:82vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px 0 42px;animation:rise 1s ease both}
+.photo-wrap{width:min(67vw,275px);aspect-ratio:4/5;border-radius:28px;padding:3px;background:linear-gradient(145deg,#f1d8ff,#8b5cf6,#24103b);box-shadow:0 0 45px #9333ea55;overflow:hidden;animation:glow 4s ease-in-out infinite}
 .photo-wrap img{width:100%;height:100%;object-fit:cover;object-position:center 24%;border-radius:25px;display:block}
-.eyebrow{margin-top:28px;color:#d8b4fe;letter-spacing:.28em;font-size:11px;font-weight:800}
-h1{font-size:clamp(36px,8vw,66px);line-height:1.03;margin:12px 0 10px;letter-spacing:.035em}
-.role{color:var(--muted);font-size:clamp(14px,3vw,18px);letter-spacing:.08em}
-.scroll{margin-top:36px;color:#c4b5fd;font-size:12px;letter-spacing:.18em;text-transform:uppercase;animation:bob 1.8s infinite}
-section{margin:24px 0;padding:28px;border:1px solid #ffffff16;border-radius:24px;background:linear-gradient(145deg,#171020dd,#100c19dd);box-shadow:0 18px 50px #0005;animation:rise .8s ease both}
-h2{font-size:13px;letter-spacing:.24em;color:#d8b4fe;text-transform:uppercase;margin:0 0 18px}
-p{color:#d8d1e2;line-height:1.75;margin:0}
+.eyebrow{margin-top:27px;color:#d8b4fe;letter-spacing:.28em;font-size:10px;font-weight:800}
+h1{font-size:clamp(38px,9vw,70px);line-height:1.02;margin:13px 0 12px;letter-spacing:.035em}.role{color:var(--muted);font-size:clamp(12px,3vw,16px);letter-spacing:.08em;line-height:1.8}
+.cta{display:inline-flex;margin-top:25px;text-decoration:none;color:white;background:linear-gradient(100deg,#6d28d9,#a855f7);padding:13px 21px;border-radius:999px;font-size:13px;font-weight:800;box-shadow:0 8px 28px #9333ea44;transition:transform .2s}.cta:hover{transform:translateY(-3px)}
+.scroll{margin-top:34px;color:#c4b5fd;font-size:10px;letter-spacing:.2em;text-transform:uppercase;animation:bob 1.8s infinite}
+section{margin:22px 0;padding:27px;border:1px solid var(--line);border-radius:23px;background:linear-gradient(145deg,#171020ee,#100c19ee);box-shadow:0 18px 50px #0005;animation:rise .8s ease both}
+h2{font-size:12px;letter-spacing:.24em;color:#d8b4fe;text-transform:uppercase;margin:0 0 17px}p{color:#d8d1e2;line-height:1.85;margin:0;font-size:15px}
 .skills{display:flex;flex-wrap:wrap;gap:10px}.chip{padding:10px 14px;border:1px solid #a855f755;background:#a855f712;border-radius:999px;color:#eadcff;font-size:13px}
-.link{display:inline-flex;margin-top:20px;text-decoration:none;color:white;background:linear-gradient(100deg,#7c3aed,#a855f7);padding:13px 20px;border-radius:999px;font-weight:750;box-shadow:0 8px 28px #9333ea44}
-footer{text-align:center;color:#887c9b;font-size:12px;padding:26px 0}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
-@keyframes glow{0%,100%{box-shadow:0 0 28px #9333ea44}50%{box-shadow:0 0 55px #9333eaaa}}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{border:1px solid #ffffff14;background:#ffffff08;border-radius:16px;padding:17px}.tile strong{display:block;color:#f2eaff;margin-bottom:6px}.tile span{font-size:13px;color:var(--muted);line-height:1.6}
+.contact-link{display:inline-flex;margin-top:19px;text-decoration:none;color:#fff;background:linear-gradient(100deg,#7c3aed,#a855f7);padding:13px 19px;border-radius:999px;font-weight:750;font-size:13px}
+footer{text-align:center;color:#887c9b;font-size:11px;padding:28px 0 10px;letter-spacing:.04em}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}@keyframes glow{0%,100%{box-shadow:0 0 28px #9333ea44}50%{box-shadow:0 0 55px #9333eaaa}}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+@media(max-width:560px){section{padding:22px}.grid{grid-template-columns:1fr}nav{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
 <main class="wrap">
-  <header class="hero">
-    <div class="photo-wrap"><img src="profile.jpg" alt="Portrait of Prem Piyush"></div>
-    <div class="eyebrow">WELCOME TO MY DIGITAL WORLD</div>
-    <h1>PREM PIYUSH</h1>
-    <div class="role">CREATIVE MIND · DIGITAL CREATOR</div>
-    <div class="scroll">↓ &nbsp; Scroll to explore</div>
-  </header>
-  <section>
-    <h2>About Me</h2>
-    <p>Hi, I'm Prem Piyush — a creative enthusiast interested in digital content, visual storytelling and social media. I enjoy turning ideas into engaging content and learning new creative skills.</p>
-  </section>
-  <section>
-    <h2>My Skills</h2>
-    <div class="skills">
-      <span class="chip">Social Media Management</span><span class="chip">Gaming</span>
-      <span class="chip">Video Editing</span><span class="chip">Photo Editing</span>
-      <span class="chip">Script Writing</span><span class="chip">Thumbnail Design</span>
-      <span class="chip">Logo Design</span>
-    </div>
-  </section>
-  <section>
-    <h2>Hobbies</h2>
-    <p>🏏 Playing Cricket</p>
-  </section>
-  <section>
-    <h2>Connect With Me</h2>
-    <p>Find me on Instagram for my latest updates and creative work.</p>
-    <a class="link" href="https://www.instagram.com/rev.x23_/" target="_blank" rel="noopener noreferrer">Visit Instagram ↗</a>
-  </section>
-  <footer>© <span id="year"></span> Prem Piyush · Personal Digital Portfolio</footer>
+<nav><a class="brand" href="#top">PP / PORTFOLIO</a><a href="#connect">LET'S CONNECT ↗</a></nav>
+<header class="hero" id="top">
+  <div class="photo-wrap"><img src="profile.jpg" alt="Portrait of Prem Piyush"></div>
+  <div class="eyebrow">WELCOME TO MY DIGITAL WORLD</div>
+  <h1>PREM PIYUSH</h1>
+  <div class="role">CREATIVE THINKER · STORYTELLER · LIFELONG LEARNER</div>
+  <a class="cta" href="#about">EXPLORE MY PORTFOLIO ↓</a>
+  <div class="scroll">SCROLL TO DISCOVER</div>
+</header>
+<section id="about"><h2>About Me</h2>
+<p>I'm Prem Piyush — a creative individual passionate about storytelling, filmmaking, video editing, and education. I enjoy transforming ideas into engaging visual stories and sharing knowledge through teaching. Curiosity drives me to explore new places, learn new skills, and look at everyday things from fresh perspectives. I believe every experience is an opportunity to grow, create something meaningful, and become better than yesterday.</p>
+</section>
+<section><h2>My Skills</h2><div class="skills"><span class="chip">Video Editing</span><span class="chip">Script Writing</span><span class="chip">Filmmaking</span><span class="chip">Teaching</span></div></section>
+<section><h2>My Experience</h2><div class="grid"><div class="tile"><strong>Teaching</strong><span>1 year of teaching experience — helping learners understand concepts and making learning clear and engaging.</span></div><div class="tile"><strong>Creative Practice</strong><span>Exploring visual storytelling, editing, and ideas through continuous learning and personal projects.</span></div></div></section>
+<section><h2>Beyond Work</h2><div class="skills"><span class="chip">✈️ Travelling</span><span class="chip">🎮 Playing Games</span><span class="chip">🏏 Cricket</span></div></section>
+<section id="connect"><h2>Connect With Me</h2><p>Have a creative idea or want to connect? Find me on Instagram.</p><a class="contact-link" href="https://www.instagram.com/rev.x23_/" target="_blank" rel="noopener noreferrer">@rev.x23_ · Instagram ↗</a></section>
+<footer>© <span id="year"></span> PREM PIYUSH · MADE WITH CREATIVITY</footer>
 </main>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body></html>
